@@ -2,7 +2,9 @@
 
 Bookstore Simulation Capstone is a 3D Unity-based retail simulation inspired by a National Book Store-style environment. The project demonstrates common bookstore operations such as customer service, inventory awareness, product interaction, checkout flow, and in-store navigation.
 
-This project was developed as a capstone/demo application to simulate bookstore workflows in an interactive 3D environment.
+This project was developed as a capstone/demo application to simulate bookstore workflows in an interactive 3D environment. 
+
+Developed by Brian Hebron and Charles Durr
 
 ## Project Overview
 
@@ -51,7 +53,9 @@ The WebGL version allows the simulation to be played directly in a browser witho
 ## WebGL Build Notes
 
 itch.io link to play the game on browser: https://bookstore-capstone.itch.io/nbs-bookstore-simulation
+
 Survey and Consent Form: https://forms.gle/RcQrvhbB1xqqJN1R6
+
 The project has been exported as a Unity WebGL build for browser play. When hosting the WebGL version, the build folder should contain:
 
 ```text
